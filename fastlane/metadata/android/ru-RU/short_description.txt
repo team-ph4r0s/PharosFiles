@@ -1,0 +1,1 @@
+Файлы со вкладками, ZIP/TAR, .phvault, SHA-256/512 и сеть в standard.
