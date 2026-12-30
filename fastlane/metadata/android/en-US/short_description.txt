@@ -1,0 +1,1 @@
+Multi-tab local file manager with ZIP/TAR, .phvault, and SHA-256/512.
